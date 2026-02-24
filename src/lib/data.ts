@@ -1,6 +1,6 @@
 import type { NavLink, Stat, StudentReport, InstructionalVideo, Dataset } from './definitions';
 import { PlaceHolderImages } from './placeholder-images';
-import { Bot, Home, Upload, FileCheck2 } from 'lucide-react';
+import { Bot, Home, Upload, FileCheck2, FolderKanban } from 'lucide-react';
 
 export const navLinks: NavLink[] = [
   { href: "/", label: "Home" },
@@ -36,9 +36,10 @@ export const instructionalVideos: InstructionalVideo[] = [
 
 export const dashboardNavLinks: NavLink[] = [
   { href: '/dashboard', label: 'Dashboard', icon: Home },
+  { href: '/dashboard/proyectos', label: 'Proyectos', icon: FolderKanban },
+  { href: '/dashboard/subir-informe', label: 'Subir Informe', icon: Upload },
+  { href: '/dashboard/validar-informes', label: 'Validar Informes', icon: FileCheck2 },
   { href: '/dashboard/asistente-ia', label: 'Asistente IA', icon: Bot },
-  { href: '#', label: 'Subir Informe', icon: Upload },
-  { href: '#', label: 'Validar Informes', icon: FileCheck2 },
 ];
 
 export const datasets: Dataset[] = [
