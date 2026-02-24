@@ -1,0 +1,44 @@
+{
+  "entities": {
+    "Dataset": {
+      "title": "Dataset",
+      "description": "A collection of data for statistical projects.",
+      "type": "object",
+      "properties": {
+        "title": {
+          "type": "string",
+          "description": "Title of the dataset."
+        },
+        "school": {
+          "type": "string",
+          "description": "The school that provided the dataset."
+        },
+        "theme": {
+          "type": "string",
+          "description": "The theme of the dataset (e.g., Salud, Sostenibilidad)."
+        },
+        "course": {
+          "type": "string",
+          "description": "The course level (e.g., 3º ESO)."
+        },
+        "publishedDate": {
+          "type": "string",
+          "format": "date",
+          "description": "The date the dataset was published."
+        }
+      },
+      "required": ["title", "school", "theme", "course", "publishedDate"]
+    }
+  },
+  "auth": {
+    "providers": []
+  },
+  "firestore": {
+    "/datasets/{datasetId}": {
+      "schema": {
+        "$ref": "#/backend/entities/Dataset"
+      },
+      "description": "Collection of datasets for student projects."
+    }
+  }
+}

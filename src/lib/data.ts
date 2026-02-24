@@ -1,4 +1,4 @@
-import type { NavLink, Stat, Dataset, StudentReport, InstructionalVideo } from './definitions';
+import type { NavLink, Stat, StudentReport, InstructionalVideo } from './definitions';
 import { PlaceHolderImages } from './placeholder-images';
 import { Bot, Home, Upload, FileCheck2 } from 'lucide-react';
 
@@ -14,15 +14,6 @@ export const stats: Stat[] = [
   { value: '150+', label: 'Informes publicados' },
   { value: '500+', label: 'Alumnos participantes' },
   { value: '3', label: 'Temáticas de estudio' },
-];
-
-export const datasets: Dataset[] = [
-  { id: '1', title: 'Pasos diarios vs. Horas de pantalla', school: 'IES Mediterráneo', theme: 'Salud Digital', course: '3º ESO', publishedDate: '2023-10-15' },
-  { id: '2', title: 'Uso de transporte sostenible al instituto', school: 'Colegio Cervantes', theme: 'Sostenibilidad', course: '4º ESO', publishedDate: '2023-10-12' },
-  { id: '3', title: 'Nivel de actividad física semanal', school: 'IES El Palmeral', theme: 'Salud', course: '2º ESO', publishedDate: '2023-10-10' },
-  { id: '4', title: 'Reciclaje de residuos en hogares', school: 'Liceo Francés', theme: 'Sostenibilidad', course: '1º Bach', publishedDate: '2023-10-05' },
-  { id: '5', title: 'Horas de sueño y rendimiento académico', school: 'IES Mediterráneo', theme: 'Salud', course: '1º Bach', publishedDate: '2023-10-02' },
-  { id: '6', title: 'Consumo de agua en el centro educativo', school: 'Colegio Cervantes', theme: 'Sostenibilidad', course: '3º ESO', publishedDate: '2023-09-28' },
 ];
 
 const getImage = (id: string) => PlaceHolderImages.find(img => img.id === id) || PlaceHolderImages[0];
