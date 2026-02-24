@@ -1,3 +1,70 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-background",
+      "description": "A modern classroom with students collaborating around a table with laptops and charts.",
+      "imageUrl": "https://images.unsplash.com/photo-1681487097558-8856c9212cb0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzdHVkZW50cyUyMGNvbGxhYm9yYXRpbmd8ZW58MHx8fHwxNzcxODg5MDc3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "students collaborating"
+    },
+    {
+      "id": "report-1",
+      "description": "A colorful bar chart showing statistical data analysis.",
+      "imageUrl": "https://images.unsplash.com/photo-1591696205602-2f950c417cb9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxkYXRhJTIwY2hhcnR8ZW58MHx8fHwxNzcxODY5MDU4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "data chart"
+    },
+    {
+      "id": "report-2",
+      "description": "Students working together on a laptop, analyzing data.",
+      "imageUrl": "https://images.unsplash.com/photo-1611093342893-e61fe4d65e22?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzdHVkZW50cyUyMGxhcHRvcHxlbnwwfHx8fDE3NzE5MzQ5OTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "students laptop"
+    },
+    {
+      "id": "report-3",
+      "description": "A close-up of a screen displaying complex graphs and data points.",
+      "imageUrl": "https://images.unsplash.com/photo-1656510922456-e9018507288f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxkYXRhJTIwZ3JhcGh8ZW58MHx8fHwxNzcxOTAyMzA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "data graph"
+    },
+    {
+      "id": "report-4",
+      "description": "A person pointing at a presentation screen with charts during a meeting.",
+      "imageUrl": "https://images.unsplash.com/photo-1765438864799-6e620d420a6d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxkYXRhJTIwcHJlc2VudGF0aW9ufGVufDB8fHx8MTc3MTkzNDk5NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "data presentation"
+    },
+    {
+      "id": "report-5",
+      "description": "An abstract visualization of network data connections.",
+      "imageUrl": "https://images.unsplash.com/photo-1666875753105-c63a6f3bdc86?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxkYXRhJTIwdmlzdWFsaXphdGlvbnxlbnwwfHx8fDE3NzE4OTM0MTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "data visualization"
+    },
+    {
+      "id": "report-6",
+      "description": "A pie chart being drawn on a clear glass board.",
+      "imageUrl": "https://images.unsplash.com/photo-1591696205602-2f950c417cb9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxwaWUlMjBjaGFydHxlbnwwfHx8fDE3NzE5MzQ5OTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pie chart"
+    },
+    {
+      "id": "video-1",
+      "description": "Thumbnail for a tutorial on using spreadsheet software.",
+      "imageUrl": "https://images.unsplash.com/photo-1616627981431-ed306bb11ac0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxzcHJlYWRzaGVldCUyMHR1dG9yaWFsfGVufDB8fHx8MTc3MTkzNDk5NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "spreadsheet tutorial"
+    },
+    {
+      "id": "video-2",
+      "description": "Thumbnail for a video about creating box plots.",
+      "imageUrl": "https://picsum.photos/seed/109/600/400",
+      "imageHint": "box plot"
+    },
+    {
+      "id": "video-3",
+      "description": "Thumbnail for a tutorial on calculating statistical means.",
+      "imageUrl": "https://images.unsplash.com/photo-1730789701634-5386e7271462?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjYWxjdWxhdG9yJTIwc3RhdGlzdGljc3xlbnwwfHx8fDE3NzE5MzQ5OTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "calculator statistics"
+    },
+    {
+      "id": "video-4",
+      "description": "Thumbnail for a lesson about data interpretation.",
+      "imageUrl": "https://images.unsplash.com/photo-1599658880436-c61792e70672?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxkYXRhJTIwYW5hbHlzaXN8ZW58MHx8fHwxNzcxODk2NDA2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "data analysis"
+    }
+  ]
 }
