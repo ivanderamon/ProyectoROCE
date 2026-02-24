@@ -50,9 +50,30 @@ export const datasets: Dataset[] = [
   { id: 'ds4', title: 'Análisis del rendimiento en matemáticas vs. lengua', school: 'Liceo Francés', theme: 'Académico', course: '2º ESO', publishedDate: '2023-03-10' },
   { id: 'ds5', title: 'Consumo de snacks y bebidas en el instituto', school: 'IES Mediterráneo', theme: 'Salud', course: '3º ESO', publishedDate: '2023-05-20' },
   { id: 'ds6', title: 'Percepción sobre la carga de deberes', school: 'Colegio Cervantes', theme: 'Académico', course: '4º ESO', publishedDate: '2023-02-18' },
+  { id: 'ds7', title: 'Uso de pantallas vs. Actividad física (Clase A)', school: 'IES El Palmeral', theme: 'Salud', course: '3º ESO', publishedDate: '2024-01-10' },
+  { id: 'ds8', title: 'Uso de pantallas vs. Actividad física (Clase B)', school: 'Liceo Francés', theme: 'Salud', course: '3º ESO', publishedDate: '2024-01-11' },
+  { id: 'ds9', title: 'Uso de pantallas vs. Actividad física (Clase C)', school: 'Colegio Cervantes', theme: 'Salud', course: '3º ESO', publishedDate: '2024-01-12' },
 ];
 
 export const studyProjects: StudyProject[] = [
+  {
+    id: "proj4",
+    slug: "relacion-pantallas-sedentarismo",
+    title: "¿Te paralizan las pantallas? Relación entre el tiempo de uso de pantallas y el sedentarismo",
+    description: "Una investigación profunda sobre cómo el tiempo frente a las pantallas se correlaciona con los niveles de actividad física en adolescentes.",
+    enunciado: "Este proyecto busca que los alumnos investiguen la relación entre dos variables muy presentes en su día a día: el uso de dispositivos electrónicos y el sedentarismo. A través de encuestas y registros de actividad, los estudiantes recopilarán datos anónimos, los organizarán en hojas de cálculo y utilizarán herramientas estadísticas para determinar si existe una correlación. El objetivo es que aprendan a plantear una hipótesis, analizar datos bivariados y presentar sus conclusiones de forma crítica.",
+    schoolCount: 12,
+    studentCount: 250,
+    videoIds: ["iv1", "iv2", "iv4"],
+    datasetTheme: "Salud",
+    resources: [
+      { name: "Enunciado Detallado (PDF)", url: "#" },
+      { name: "Plantilla para Registro de Actividad", url: "#" },
+      { name: "Guía para el Análisis de Correlación", url: "#" },
+    ],
+    imageUrl: getImage('study-4').imageUrl,
+    imageHint: getImage('study-4').imageHint
+  },
   {
     id: "proj1",
     slug: "analisis-calidad-aire",

@@ -83,6 +83,12 @@
       "description": "An image representing a study on food waste.",
       "imageUrl": "https://images.unsplash.com/photo-1605600659908-0ef719419d41?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxmb29kJTIwd2FzdGV8ZW58MHx8fHwxNzcxOTQ0MDQ0fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "food waste"
+    },
+    {
+      "id": "study-4",
+      "description": "A person sitting on a couch using a laptop, representing a sedentary lifestyle.",
+      "imageUrl": "https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzZWRlbnRhcnklMjBsaWZlc3R5bGV8ZW58MHx8fHwxNzcxOTQ0MDQ1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sedentary lifestyle"
     }
   ]
 }
