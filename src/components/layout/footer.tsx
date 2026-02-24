@@ -42,6 +42,9 @@ const Footer = () => {
             </a>
           </div>
         </div>
+        <div className="text-center mt-4">
+            <p className="text-xs text-muted-foreground">Proyecto creado por Iván de Ramón Ibáñez para el MAES de la UNIR.</p>
+        </div>
       </div>
     </footer>
   );

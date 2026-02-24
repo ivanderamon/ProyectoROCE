@@ -1,9 +1,10 @@
-import type { NavLink, Stat, StudentReport, InstructionalVideo, Dataset } from './definitions';
+import type { NavLink, Stat, StudentReport, InstructionalVideo, Dataset, StudyProject } from './definitions';
 import { PlaceHolderImages } from './placeholder-images';
 import { Bot, Home, Upload, FileCheck2, FolderKanban } from 'lucide-react';
 
 export const navLinks: NavLink[] = [
   { href: "/", label: "Home" },
+  { href: "/estudios", label: "Estudios" },
   { href: "/datos", label: "Datos Abiertos" },
   { href: "/informes", label: "Informes" },
   { href: "/aula-invertida", label: "Aula Invertida" },
@@ -49,4 +50,60 @@ export const datasets: Dataset[] = [
   { id: 'ds4', title: 'Análisis del rendimiento en matemáticas vs. lengua', school: 'Liceo Francés', theme: 'Académico', course: '2º ESO', publishedDate: '2023-03-10' },
   { id: 'ds5', title: 'Consumo de snacks y bebidas en el instituto', school: 'IES Mediterráneo', theme: 'Salud', course: '3º ESO', publishedDate: '2023-05-20' },
   { id: 'ds6', title: 'Percepción sobre la carga de deberes', school: 'Colegio Cervantes', theme: 'Académico', course: '4º ESO', publishedDate: '2023-02-18' },
+];
+
+export const studyProjects: StudyProject[] = [
+  {
+    id: "proj1",
+    slug: "analisis-calidad-aire",
+    title: "Análisis de la Calidad del Aire en Entornos Urbanos",
+    description: "Estudio comparativo de la calidad del aire en diferentes zonas de la ciudad y su correlación con el tráfico y zonas verdes.",
+    enunciado: "El objetivo de este proyecto es que los estudiantes aprendan a recopilar, analizar y visualizar datos medioambientales. Utilizando sensores o datasets públicos, los alumnos investigarán cómo factores como el tráfico, la densidad de población y la presencia de parques afectan a la calidad del aire. Deberán formular una hipótesis, recoger y limpiar datos, realizar un análisis estadístico básico (medias, comparaciones) y presentar sus conclusiones en un informe con gráficos.",
+    schoolCount: 5,
+    studentCount: 75,
+    videoIds: ["iv1", "iv4"],
+    datasetTheme: "Sostenibilidad",
+    resources: [
+      { name: "Enunciado del Proyecto (PDF)", url: "#" },
+      { name: "Glosario de Términos Medioambientales", url: "#" },
+      { name: "Guía de Análisis de Datos", url: "#" },
+    ],
+    imageUrl: getImage('study-1').imageUrl,
+    imageHint: getImage('study-1').imageHint
+  },
+  {
+    id: "proj2",
+    slug: "impacto-tiempo-pantalla",
+    title: "Impacto del Tiempo de Pantalla en el Rendimiento Académico",
+    description: "Investigación sobre cómo las horas dedicadas a dispositivos electrónicos afectan a las calificaciones y la concentración.",
+    enunciado: "En este proyecto, los alumnos explorarán la posible correlación entre el tiempo de uso de pantallas (móviles, ordenadores, TV) y el rendimiento académico. Los estudiantes diseñarán una encuesta, recopilarán datos de sus compañeros (de forma anónima), y analizarán los resultados buscando patrones. Aprenderán sobre encuestas, variables, diagramas de dispersión y cómo interpretar una correlación.",
+    schoolCount: 8,
+    studentCount: 120,
+    videoIds: ["iv1", "iv2", "iv3"],
+    datasetTheme: "Salud",
+    resources: [
+      { name: "Enunciado del Proyecto (PDF)", url: "#" },
+      { name: "Modelo de Encuesta", url: "#" },
+      { name: "Guía de Correlación Simple", url: "#" },
+    ],
+    imageUrl: getImage('study-2').imageUrl,
+    imageHint: getImage('study-2').imageHint
+  },
+  {
+    id: "proj3",
+    slug: "habitos-consumo-desperdicio-alimentos",
+    title: "Hábitos de Consumo y Desperdicio de Alimentos",
+    description: "Análisis de los patrones de consumo de alimentos en los hogares y la cantidad de comida que se desperdicia semanalmente.",
+    enunciado: "Este proyecto de ciencia ciudadana busca concienciar sobre el desperdicio de alimentos. Los estudiantes llevarán un diario de consumo y desperdicio en sus hogares durante una semana. Luego, agregarán los datos (anónimamente) para analizar los tipos de alimentos que más se desperdician, las posibles causas y el impacto económico. El proyecto abarca la recogida de datos, el cálculo de porcentajes y la creación de gráficos de barras o circulares para comunicar los hallazgos.",
+    schoolCount: 3,
+    studentCount: 45,
+    videoIds: ["iv1", "iv3"],
+    datasetTheme: "Social",
+    resources: [
+      { name: "Enunciado del Proyecto (PDF)", url: "#" },
+      { name: "Diario de Registro de Alimentos", url: "#" },
+    ],
+    imageUrl: getImage('study-3').imageUrl,
+    imageHint: getImage('study-3').imageHint
+  }
 ];

@@ -65,6 +65,24 @@
       "description": "Thumbnail for a lesson about data interpretation.",
       "imageUrl": "https://images.unsplash.com/photo-1599658880436-c61792e70672?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxkYXRhJTIwYW5hbHlzaXN8ZW58MHx8fHwxNzcxODk2NDA2fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "data analysis"
+    },
+    {
+      "id": "study-1",
+      "description": "An image representing a study on air quality.",
+      "imageUrl": "https://images.unsplash.com/photo-1747224317423-c4d8bd95b04e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxhaXIlMjBxdWFsaXR5fGVufDB8fHx8MTc3MTk0NDA0NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "air quality"
+    },
+    {
+      "id": "study-2",
+      "description": "An image representing a study on screen time.",
+      "imageUrl": "https://images.unsplash.com/photo-1587978834371-9494c5a02221?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzY3JlZW4lMjB0aW1lfGVufDB8fHx8MTc3MTk0NDA0NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "screen time"
+    },
+    {
+      "id": "study-3",
+      "description": "An image representing a study on food waste.",
+      "imageUrl": "https://images.unsplash.com/photo-1605600659908-0ef719419d41?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxmb29kJTIwd2FzdGV8ZW58MHx8fHwxNzcxOTQ0MDQ0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "food waste"
     }
   ]
 }

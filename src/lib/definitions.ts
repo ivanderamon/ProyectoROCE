@@ -34,3 +34,18 @@ export type InstructionalVideo = {
   imageUrl: string;
   imageHint: string;
 };
+
+export type StudyProject = {
+  id: string;
+  slug: string;
+  title: string;
+  description: string;
+  enunciado: string;
+  schoolCount: number;
+  studentCount: number;
+  videoIds: string[];
+  datasetTheme: string;
+  resources: { name: string; url: string }[];
+  imageUrl: string;
+  imageHint: string;
+};
