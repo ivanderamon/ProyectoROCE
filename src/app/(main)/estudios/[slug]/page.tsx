@@ -49,7 +49,7 @@ export default function StudyProjectPage({ params }: { params: { slug: string } 
           </Card>
         </div>
         <div className="lg:w-2/3">
-          <Badge variant="secondary" className="mb-2">Guía de Estudio</Badge>
+          <Badge variant="secondary" className="mb-2">Guía de Proyecto</Badge>
           <h1 className="text-3xl font-bold tracking-tight sm:text-4xl font-headline mb-4">{project.title}</h1>
           <p className="text-lg text-muted-foreground mb-6">{project.enunciado}</p>
 

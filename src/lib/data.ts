@@ -4,8 +4,8 @@ import { Bot, Home, Upload, FileCheck2, FolderKanban } from 'lucide-react';
 
 export const navLinks: NavLink[] = [
   { href: "/", label: "Home" },
-  { href: "/estudios", label: "Estudios" },
-  { href: "/datos", label: "Datos Abiertos" },
+  { href: "/estudios", label: "Proyectos" },
+  { href: "/sobre-nosotros", label: "Sobre Nosotros" },
   { href: "/informes", label: "Informes" },
   { href: "/aula-invertida", label: "Aula Invertida" },
 ];
