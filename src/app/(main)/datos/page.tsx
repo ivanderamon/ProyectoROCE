@@ -1,7 +1,6 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import { collection } from "firebase/firestore";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import {
@@ -19,31 +18,16 @@ import {
   TableHeader,
   TableRow,
 } from "@/components/ui/table";
-import { Download, Search, Loader2 } from "lucide-react";
+import { Download, Search } from "lucide-react";
 import type { Dataset } from "@/lib/definitions";
-import { Alert, AlertDescription, AlertTitle } from "@/components/ui/alert";
-import { useCollection } from "@/hooks/use-collection";
-import { useFirestore } from "@/hooks/use-firebase";
-
-type DatasetWithId = Dataset & { id: string };
+import { datasets } from "@/lib/data";
 
 export default function DatosAbiertosPage() {
   const [searchTerm, setSearchTerm] = useState("");
   const [selectedTheme, setSelectedTheme] = useState("all");
   const [selectedCourse, setSelectedCourse] = useState("all");
 
-  const firestore = useFirestore();
-  const datasetsQuery = useMemo(
-    () => (firestore ? collection(firestore, "datasets") : null),
-    [firestore]
-  );
-
-  const { data: datasets, loading, error } = useCollection<Dataset>(
-    datasetsQuery
-  );
-
   const filteredDatasets = useMemo(() => {
-    if (!datasets) return [];
     return datasets.filter((dataset) => {
       const searchMatch =
         searchTerm === "" ||
@@ -55,19 +39,17 @@ export default function DatosAbiertosPage() {
         selectedCourse === "all" || dataset.course === selectedCourse;
       return searchMatch && themeMatch && courseMatch;
     });
-  }, [datasets, searchTerm, selectedTheme, selectedCourse]);
+  }, [searchTerm, selectedTheme, selectedCourse]);
 
   const uniqueThemes = useMemo(() => {
-    if (!datasets) return [];
     const themes = new Set(datasets.map((d) => d.theme));
     return Array.from(themes).sort();
-  }, [datasets]);
+  }, []);
 
   const uniqueCourses = useMemo(() => {
-    if (!datasets) return [];
     const courses = new Set(datasets.map((d) => d.course));
     return Array.from(courses).sort();
-  }, [datasets]);
+  }, []);
 
   return (
     <div className="container mx-auto px-4 py-12 md:px-6">
@@ -120,64 +102,51 @@ export default function DatosAbiertosPage() {
         </Select>
       </div>
 
-      {loading && (
-        <div className="flex justify-center items-center py-10">
-          <Loader2 className="h-8 w-8 animate-spin text-primary" />
-        </div>
-      )}
-      {error && (
-        <Alert variant="destructive">
-          <AlertTitle>Error al cargar los datos</AlertTitle>
-          <AlertDescription>{error.message}</AlertDescription>
-        </Alert>
-      )}
-      {!loading && !error && (
-        <div className="rounded-lg border">
-          <Table>
-            <TableHeader>
-              <TableRow>
-                <TableHead>Título del Dataset</TableHead>
-                <TableHead className="hidden md:table-cell">
-                  Centro Educativo
-                </TableHead>
-                <TableHead className="hidden sm:table-cell">Temática</TableHead>
-                <TableHead className="hidden lg:table-cell">Curso</TableHead>
-                <TableHead className="text-right">Acción</TableHead>
-              </TableRow>
-            </TableHeader>
-            <TableBody>
-              {filteredDatasets.length > 0 ? (
-                filteredDatasets.map((dataset) => (
-                  <TableRow key={(dataset as DatasetWithId).id}>
-                    <TableCell className="font-medium">{dataset.title}</TableCell>
-                    <TableCell className="hidden md:table-cell text-muted-foreground">
-                      {dataset.school}
-                    </TableCell>
-                    <TableCell className="hidden sm:table-cell text-muted-foreground">
-                      {dataset.theme}
-                    </TableCell>
-                    <TableCell className="hidden lg:table-cell text-muted-foreground">
-                      {dataset.course}
-                    </TableCell>
-                    <TableCell className="text-right">
-                      <Button variant="ghost" size="icon">
-                        <Download className="h-4 w-4" />
-                        <span className="sr-only">Descargar</span>
-                      </Button>
-                    </TableCell>
-                  </TableRow>
-                ))
-              ) : (
-                <TableRow>
-                  <TableCell colSpan={5} className="text-center h-24">
-                    No se encontraron datasets.
+      <div className="rounded-lg border">
+        <Table>
+          <TableHeader>
+            <TableRow>
+              <TableHead>Título del Dataset</TableHead>
+              <TableHead className="hidden md:table-cell">
+                Centro Educativo
+              </TableHead>
+              <TableHead className="hidden sm:table-cell">Temática</TableHead>
+              <TableHead className="hidden lg:table-cell">Curso</TableHead>
+              <TableHead className="text-right">Acción</TableHead>
+            </TableRow>
+          </TableHeader>
+          <TableBody>
+            {filteredDatasets.length > 0 ? (
+              filteredDatasets.map((dataset) => (
+                <TableRow key={dataset.id}>
+                  <TableCell className="font-medium">{dataset.title}</TableCell>
+                  <TableCell className="hidden md:table-cell text-muted-foreground">
+                    {dataset.school}
+                  </TableCell>
+                  <TableCell className="hidden sm:table-cell text-muted-foreground">
+                    {dataset.theme}
+                  </TableCell>
+                  <TableCell className="hidden lg:table-cell text-muted-foreground">
+                    {dataset.course}
+                  </TableCell>
+                  <TableCell className="text-right">
+                    <Button variant="ghost" size="icon">
+                      <Download className="h-4 w-4" />
+                      <span className="sr-only">Descargar</span>
+                    </Button>
                   </TableCell>
                 </TableRow>
-              )}
-            </TableBody>
-          </Table>
-        </div>
-      )}
+              ))
+            ) : (
+              <TableRow>
+                <TableCell colSpan={5} className="text-center h-24">
+                  No se encontraron datasets.
+                </TableCell>
+              </TableRow>
+            )}
+          </TableBody>
+        </Table>
+      </div>
     </div>
   );
 }

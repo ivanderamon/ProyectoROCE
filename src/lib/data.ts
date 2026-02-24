@@ -1,4 +1,4 @@
-import type { NavLink, Stat, StudentReport, InstructionalVideo } from './definitions';
+import type { NavLink, Stat, StudentReport, InstructionalVideo, Dataset } from './definitions';
 import { PlaceHolderImages } from './placeholder-images';
 import { Bot, Home, Upload, FileCheck2 } from 'lucide-react';
 
@@ -39,4 +39,13 @@ export const dashboardNavLinks: NavLink[] = [
   { href: '/dashboard/asistente-ia', label: 'Asistente IA', icon: Bot },
   { href: '#', label: 'Subir Informe', icon: Upload },
   { href: '#', label: 'Validar Informes', icon: FileCheck2 },
+];
+
+export const datasets: Dataset[] = [
+  { id: 'ds1', title: 'Uso de dispositivos móviles en el recreo', school: 'IES Mediterráneo', theme: 'Salud', course: '3º ESO', publishedDate: '2023-05-15' },
+  { id: 'ds2', title: 'Hábitos de reciclaje en el centro', school: 'Colegio Cervantes', theme: 'Sostenibilidad', course: '4º ESO', publishedDate: '2023-04-22' },
+  { id: 'ds3', title: 'Preferencia de actividades extraescolares', school: 'IES El Palmeral', theme: 'Social', course: '1º Bachillerato', publishedDate: '2023-06-01' },
+  { id: 'ds4', title: 'Análisis del rendimiento en matemáticas vs. lengua', school: 'Liceo Francés', theme: 'Académico', course: '2º ESO', publishedDate: '2023-03-10' },
+  { id: 'ds5', title: 'Consumo de snacks y bebidas en el instituto', school: 'IES Mediterráneo', theme: 'Salud', course: '3º ESO', publishedDate: '2023-05-20' },
+  { id: 'ds6', title: 'Percepción sobre la carga de deberes', school: 'Colegio Cervantes', theme: 'Académico', course: '4º ESO', publishedDate: '2023-02-18' },
 ];
